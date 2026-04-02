@@ -1,0 +1,10 @@
+Andrés Molina, dificultad para respirar, A
+Valeria Castillo, esguince de tobillo, C
+Roberto Aguilar, quemadura leve, D
+Fernanda Ríos, dolor abdominal intenso, B
+Diego Navarro, reacción alérgica, A
+Camila Torres, migraña severa, C
+Jorge Pineda, cortada profunda, B
+Sofía Herrera, malestar general, E
+Luis Cifuentes, fractura de brazo, B
+Mariana Salazar, infección leve, D
